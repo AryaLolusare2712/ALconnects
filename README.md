@@ -1,5 +1,15 @@
 # Arya Lolusare Portfolio Website
 
+## Architecture
+
+```mermaid
+flowchart LR
+  V[Visitor] --> F[React and Vite frontend]
+  F --> A[FastAPI backend]
+  A --> D[Profile and project data]
+  A --> F
+```
+
 A modern full-stack portfolio website showcasing my projects, skills, achievements, and experience as a GenAI / LLM Engineer and Full-Stack Developer.
 
 <p align="center">
