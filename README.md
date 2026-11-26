@@ -1,5 +1,9 @@
 # Arya Lolusare Portfolio Website
 
+## Project contribution
+
+Presents projects, skills, and professional experience through a responsive portfolio backed by an API-driven profile layer.
+
 ## Architecture
 
 ```mermaid
@@ -11,6 +15,8 @@ flowchart LR
 ```
 
 A modern full-stack portfolio website showcasing my projects, skills, achievements, and experience as a GenAI / LLM Engineer and Full-Stack Developer.
+
+[![Live site](https://img.shields.io/badge/Live%20site-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://alconnects.vercel.app/)
 
 <p align="center">
   <img src="assets/portfolio-homepage.png" alt="Portfolio Homepage" width="100%">
