@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # Arya Lolusare Portfolio Website
 
 ## Project contribution
@@ -319,3 +315,7 @@ Email: ayalolusare0909@gmail.com
 <p align="center">
 Built and designed by Arya Lolusare
 </p>
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
